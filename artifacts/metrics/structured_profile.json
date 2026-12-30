@@ -1,0 +1,243 @@
+{
+  "stage": "structured_etl",
+  "input": "data\\raw\\complaints.csv",
+  "output": "data\\processed\\structured_clean.parquet",
+  "total_rows": 20121541,
+  "distinct_complaint_ids": 20121541,
+  "min_date": "2011-12-01",
+  "max_date": "2026-12-29",
+  "year_counts": {
+    "2011": 2536,
+    "2012": 72368,
+    "2013": 108214,
+    "2014": 152908,
+    "2015": 168264,
+    "2016": 191285,
+    "2017": 242735,
+    "2018": 257112,
+    "2019": 277235,
+    "2020": 444212,
+    "2021": 495939,
+    "2022": 800245,
+    "2023": 1292041,
+    "2024": 2734252,
+    "2025": 5442891,
+    "2026": 7439304
+  },
+  "null_counts": {
+    "product": 0,
+    "sub_product": 235275,
+    "issue": 6,
+    "sub_issue": 962776,
+    "company": 0,
+    "state": 64791,
+    "submitted_via": 0,
+    "company_response": 21,
+    "timely_response": 0
+  },
+  "top_products": [
+    {
+      "product": "Credit reporting or other personal consumer reports",
+      "count": 14364583
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "count": 2163764
+    },
+    {
+      "product": "Debt collection",
+      "count": 1271065
+    },
+    {
+      "product": "Mortgage",
+      "count": 471913
+    },
+    {
+      "product": "Checking or savings account",
+      "count": 426416
+    },
+    {
+      "product": "Credit card",
+      "count": 378069
+    },
+    {
+      "product": "Credit card or prepaid card",
+      "count": 206356
+    },
+    {
+      "product": "Money transfer, virtual currency, or money service",
+      "count": 205307
+    },
+    {
+      "product": "Credit reporting",
+      "count": 140426
+    },
+    {
+      "product": "Student loan",
+      "count": 138775
+    },
+    {
+      "product": "Vehicle loan or lease",
+      "count": 111817
+    },
+    {
+      "product": "Bank account or service",
+      "count": 86198
+    },
+    {
+      "product": "Payday loan, title loan, personal loan, or advance loan",
+      "count": 45775
+    },
+    {
+      "product": "Consumer Loan",
+      "count": 31559
+    },
+    {
+      "product": "Payday loan, title loan, or personal loan",
+      "count": 30614
+    },
+    {
+      "product": "Prepaid card",
+      "count": 25449
+    },
+    {
+      "product": "Debt or credit management",
+      "count": 11499
+    },
+    {
+      "product": "Payday loan",
+      "count": 5528
+    },
+    {
+      "product": "Money transfers",
+      "count": 5354
+    },
+    {
+      "product": "Other financial service",
+      "count": 1056
+    }
+  ],
+  "top_issues": [
+    {
+      "issue": "Incorrect information on your report",
+      "count": 9336017
+    },
+    {
+      "issue": "Improper use of your report",
+      "count": 3814662
+    },
+    {
+      "issue": "Problem with a company's investigation into an existing problem",
+      "count": 2724009
+    },
+    {
+      "issue": "Problem with a credit reporting company's investigation into an existing problem",
+      "count": 589316
+    },
+    {
+      "issue": "Attempts to collect debt not owed",
+      "count": 521017
+    },
+    {
+      "issue": "Managing an account",
+      "count": 249545
+    },
+    {
+      "issue": "Written notification about debt",
+      "count": 244353
+    },
+    {
+      "issue": "Took or threatened to take negative or legal action",
+      "count": 156518
+    },
+    {
+      "issue": "False statements or representation",
+      "count": 133173
+    },
+    {
+      "issue": "Problem with a purchase shown on your statement",
+      "count": 124334
+    },
+    {
+      "issue": "Trouble during payment process",
+      "count": 118507
+    },
+    {
+      "issue": "Loan modification,collection,foreclosure",
+      "count": 112294
+    },
+    {
+      "issue": "Incorrect information on credit report",
+      "count": 102681
+    },
+    {
+      "issue": "Communication tactics",
+      "count": 80087
+    },
+    {
+      "issue": "Loan servicing, payments, escrow account",
+      "count": 77308
+    },
+    {
+      "issue": "Other transaction problem",
+      "count": 73680
+    },
+    {
+      "issue": "Unable to get your credit report or credit score",
+      "count": 71678
+    },
+    {
+      "issue": "Dealing with your lender or servicer",
+      "count": 68980
+    },
+    {
+      "issue": "Struggling to pay mortgage",
+      "count": 66955
+    },
+    {
+      "issue": "Problem with fraud alerts or security freezes",
+      "count": 60667
+    },
+    {
+      "issue": "Cont'd attempts collect debt not owed",
+      "count": 60511
+    },
+    {
+      "issue": "Getting a credit card",
+      "count": 58431
+    },
+    {
+      "issue": "Fraud or scam",
+      "count": 55861
+    },
+    {
+      "issue": "Closing an account",
+      "count": 55083
+    },
+    {
+      "issue": "Other features, terms, or problems",
+      "count": 52356
+    },
+    {
+      "issue": "Managing the loan or lease",
+      "count": 50097
+    },
+    {
+      "issue": "Problem with a lender or other company charging your account",
+      "count": 48280
+    },
+    {
+      "issue": "Fees or interest",
+      "count": 46818
+    },
+    {
+      "issue": "Problem when making payments",
+      "count": 44035
+    },
+    {
+      "issue": "Credit monitoring or identity theft protection services",
+      "count": 43416
+    }
+  ],
+  "elapsed_seconds": 88.6
+}

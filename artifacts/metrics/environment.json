@@ -1,0 +1,9 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "java_default": "java version \"25.0.2\" 2026-01-20 LTS",
+  "java_for_spark": "openjdk version \"17.0.8\" 2023-07-18 LTS",
+  "torch": "2.9.1+cu130 True",
+  "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 621.47",
+  "pyspark": "4.3.0"
+}

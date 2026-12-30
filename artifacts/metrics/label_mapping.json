@@ -1,0 +1,38 @@
+{
+  "top_n": 15,
+  "labels": [
+    "Incorrect information on your report",
+    "Improper use of your report",
+    "Problem with a company's investigation into an existing problem",
+    "Attempts to collect debt not owed",
+    "Managing an account",
+    "Other transaction problem",
+    "Written notification about debt",
+    "Problem with a purchase shown on your statement",
+    "False statements or representation",
+    "Trouble during payment process",
+    "Dealing with your lender or servicer",
+    "Took or threatened to take negative or legal action",
+    "Closing an account",
+    "Fraud or scam",
+    "Problem caused by your funds being low"
+  ],
+  "label_to_id": {
+    "Incorrect information on your report": 0,
+    "Improper use of your report": 1,
+    "Problem with a company's investigation into an existing problem": 2,
+    "Attempts to collect debt not owed": 3,
+    "Managing an account": 4,
+    "Other transaction problem": 5,
+    "Written notification about debt": 6,
+    "Problem with a purchase shown on your statement": 7,
+    "False statements or representation": 8,
+    "Trouble during payment process": 9,
+    "Dealing with your lender or servicer": 10,
+    "Took or threatened to take negative or legal action": 11,
+    "Closing an account": 12,
+    "Fraud or scam": 13,
+    "Problem caused by your funds being low": 14
+  },
+  "label_selection": "top-N Issue labels by frequency in train period"
+}

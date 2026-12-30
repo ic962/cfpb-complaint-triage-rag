@@ -1,0 +1,32 @@
+{
+  "structured": [
+    {
+      "name": "complaints.csv.zip",
+      "url": "https://files.consumerfinance.gov/ccdb/complaints.csv.zip",
+      "sha256": "76a2d0c2ae03dc4d11a73eebd060e8b02797e4ad0db4a10f97192f10d8e5de7a"
+    }
+  ],
+  "narratives": [
+    {"name": "CCDB_Export_1_December_2011_through_April_2018.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_1_December_2011_through_April_2018.zip"},
+    {"name": "CCDB_Export_2_May_2018_through_April_2021.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_2_May_2018_through_April_2021.zip"},
+    {"name": "CCDB_Export_3_May_2021_through_October_2022.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_3_May_2021_through_October_2022.zip"},
+    {"name": "CCDB_Export_4_November_2022_through_August_2023.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_4_November_2022_through_August_2023.zip"},
+    {"name": "CCDB_Export_5_September_2023_through_March_2024.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_5_September_2023_through_March_2024.zip"},
+    {"name": "CCDB_Export_6_April_2024_through_July_2024.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_6_April_2024_through_July_2024.zip"},
+    {"name": "CCDB_Export_7_August_2024_through_October_2024.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_7_August_2024_through_October_2024.zip"},
+    {"name": "CCDB_Export_8_November_2024_through_December_2024.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_8_November_2024_through_December_2024.zip"},
+    {"name": "CCDB_Export_9_January_2025_through_February_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_9_January_2025_through_February_2025.zip"},
+    {"name": "CCDB_Export_10_March_2025_through_April_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_10_March_2025_through_April_2025.zip"},
+    {"name": "CCDB_Export_11_May_2025_through_June_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_11_May_2025_through_June_2025.zip"},
+    {"name": "CCDB_Export_12_July_2025_through_August_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_12_July_2025_through_August_2025.zip"},
+    {"name": "CCDB_Export_13_September_2025_through_October_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_13_September_2025_through_October_2025.zip"},
+    {"name": "CCDB_Export_14_November_2025_through_December_2025.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_14_November_2025_through_December_2025.zip"},
+    {"name": "CCDB_Export_15_January_2026_through_February_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_15_January_2026_through_February_2026.zip"},
+    {"name": "CCDB_Export_16_March_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_16_March_2026.zip"},
+    {"name": "CCDB_Export_17_April_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_17_April_2026.zip"},
+    {"name": "CCDB_Export_18_May_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_18_May_2026.zip"},
+    {"name": "CCDB_Export_19_June_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_19_June_2026.zip"},
+    {"name": "CCDB_Export_20_July_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_20_July_2026.zip"},
+    {"name": "CCDB_Export_21_August_2026.zip", "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_21_August_2026.zip"}
+  ]
+}

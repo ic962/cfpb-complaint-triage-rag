@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-30T06:16:14.026262+00:00",
+  "archives_dir": "data\\raw\\narratives",
+  "output_dir": "data\\interim\\narratives",
+  "archives": [
+    {
+      "archive": "CCDB_Export_12_July_2025_through_August_2025.zip",
+      "parquet": "data\\interim\\narratives\\CCDB_Export_12_July_2025_through_August_2025.parquet",
+      "status": "existing"
+    },
+    {
+      "archive": "CCDB_Export_16_March_2026.zip",
+      "parquet": "data\\interim\\narratives\\CCDB_Export_16_March_2026.parquet",
+      "status": "created",
+      "csv_rows_in_archive": 614945,
+      "narrative_rows": 21640,
+      "parquet_bytes": 8908234
+    },
+    {
+      "archive": "CCDB_Export_1_December_2011_through_April_2018.zip",
+      "parquet": "data\\interim\\narratives\\CCDB_Export_1_December_2011_through_April_2018.parquet",
+      "status": "created",
+      "csv_rows_in_archive": 1031863,
+      "narrative_rows": 291574,
+      "parquet_bytes": 111569345
+    },
+    {
+      "archive": "CCDB_Export_3_May_2021_through_October_2022.zip",
+      "parquet": "data\\interim\\narratives\\CCDB_Export_3_May_2021_through_October_2022.parquet",
+      "status": "created",
+      "csv_rows_in_archive": 977426,
+      "narrative_rows": 408046,
+      "parquet_bytes": 98390690
+    },
+    {
+      "archive": "CCDB_Export_7_August_2024_through_October_2024.zip",
+      "parquet": "data\\interim\\narratives\\CCDB_Export_7_August_2024_through_October_2024.parquet",
+      "status": "created",
+      "csv_rows_in_archive": 824514,
+      "narrative_rows": 229944,
+      "parquet_bytes": 38705834
+    }
+  ]
+}

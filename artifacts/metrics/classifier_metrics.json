@@ -1,0 +1,327 @@
+{
+  "B0_majority": {
+    "accuracy": 0.4232835887038699,
+    "macro_f1": 0.03965324428322708,
+    "weighted_f1": 0.2517685131593336,
+    "top3_accuracy": null,
+    "per_class": {
+      "Incorrect information on your report": {
+        "precision": 0.4232835887038699,
+        "recall": 1.0,
+        "f1": 0.5947986642484062,
+        "support": 38206
+      },
+      "Improper use of your report": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12228
+      },
+      "Problem with a company's investigation into an existing problem": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 9173
+      },
+      "Attempts to collect debt not owed": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6781
+      },
+      "Managing an account": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5765
+      },
+      "Other transaction problem": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1412
+      },
+      "Written notification about debt": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2860
+      },
+      "Problem with a purchase shown on your statement": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2943
+      },
+      "False statements or representation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2901
+      },
+      "Trouble during payment process": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1742
+      },
+      "Dealing with your lender or servicer": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 982
+      },
+      "Took or threatened to take negative or legal action": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1784
+      },
+      "Closing an account": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1434
+      },
+      "Fraud or scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1373
+      },
+      "Problem caused by your funds being low": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 677
+      }
+    },
+    "majority_label": "Incorrect information on your report"
+  },
+  "B1_tfidf_sgd": {
+    "accuracy": 0.6543468386124683,
+    "macro_f1": 0.6536858521458034,
+    "weighted_f1": 0.6503595731967838,
+    "top3_accuracy": 0.9629408049988367,
+    "per_class": {
+      "Incorrect information on your report": {
+        "precision": 0.7474626388555902,
+        "recall": 0.7344134429147254,
+        "f1": 0.7408805861773055,
+        "support": 38206
+      },
+      "Improper use of your report": {
+        "precision": 0.4955068122523915,
+        "recall": 0.41936539090611713,
+        "f1": 0.45426761748682287,
+        "support": 12228
+      },
+      "Problem with a company's investigation into an existing problem": {
+        "precision": 0.39466555532402586,
+        "recall": 0.4129510520004361,
+        "f1": 0.40360129987747057,
+        "support": 9173
+      },
+      "Attempts to collect debt not owed": {
+        "precision": 0.6126441248866433,
+        "recall": 0.6973897655213095,
+        "f1": 0.6522758620689655,
+        "support": 6781
+      },
+      "Managing an account": {
+        "precision": 0.8542894564505567,
+        "recall": 0.9051170858629661,
+        "f1": 0.8789690895308684,
+        "support": 5765
+      },
+      "Other transaction problem": {
+        "precision": 0.9160696008188332,
+        "recall": 0.6338526912181303,
+        "f1": 0.749267475931352,
+        "support": 1412
+      },
+      "Written notification about debt": {
+        "precision": 0.4658965896589659,
+        "recall": 0.29615384615384616,
+        "f1": 0.36212056434373663,
+        "support": 2860
+      },
+      "Problem with a purchase shown on your statement": {
+        "precision": 0.8322839152833429,
+        "recall": 0.9881073734284743,
+        "f1": 0.9035264874941743,
+        "support": 2943
+      },
+      "False statements or representation": {
+        "precision": 0.3904538341158059,
+        "recall": 0.516028955532575,
+        "f1": 0.444543429844098,
+        "support": 2901
+      },
+      "Trouble during payment process": {
+        "precision": 0.8453307392996109,
+        "recall": 0.9977037887485649,
+        "f1": 0.9152185360716166,
+        "support": 1742
+      },
+      "Dealing with your lender or servicer": {
+        "precision": 0.7234678624813154,
+        "recall": 0.9857433808553971,
+        "f1": 0.8344827586206897,
+        "support": 982
+      },
+      "Took or threatened to take negative or legal action": {
+        "precision": 0.4370748299319728,
+        "recall": 0.4321748878923767,
+        "f1": 0.4346110484780158,
+        "support": 1784
+      },
+      "Closing an account": {
+        "precision": 0.635343618513324,
+        "recall": 0.6317991631799164,
+        "f1": 0.6335664335664336,
+        "support": 1434
+      },
+      "Fraud or scam": {
+        "precision": 0.7144456886898096,
+        "recall": 0.9293517844136926,
+        "f1": 0.8078505856283634,
+        "support": 1373
+      },
+      "Problem caused by your funds being low": {
+        "precision": 0.734065934065934,
+        "recall": 0.4933530280649926,
+        "f1": 0.5901060070671378,
+        "support": 677
+      }
+    },
+    "vectorizer_features": 60000,
+    "train_rows": 153618
+  },
+  "B2_embedding_logreg": {
+    "accuracy": 0.5634437907845027,
+    "macro_f1": 0.6300030116999171,
+    "weighted_f1": 0.5786154717749997,
+    "top3_accuracy": 0.974562657183058,
+    "per_class": {
+      "Incorrect information on your report": {
+        "precision": 0.7463079777365491,
+        "recall": 0.5264356383814061,
+        "f1": 0.6173798268770336,
+        "support": 38206
+      },
+      "Improper use of your report": {
+        "precision": 0.43119101123595505,
+        "recall": 0.3922963689892051,
+        "f1": 0.41082516164946686,
+        "support": 12228
+      },
+      "Problem with a company's investigation into an existing problem": {
+        "precision": 0.26694411414982167,
+        "recall": 0.5873759947672517,
+        "f1": 0.3670674796471029,
+        "support": 9173
+      },
+      "Attempts to collect debt not owed": {
+        "precision": 0.6932017543859649,
+        "recall": 0.4661554343017254,
+        "f1": 0.5574464332951239,
+        "support": 6781
+      },
+      "Managing an account": {
+        "precision": 0.8959212376933896,
+        "recall": 0.773460537727667,
+        "f1": 0.8301992180227146,
+        "support": 5765
+      },
+      "Other transaction problem": {
+        "precision": 0.8642659279778393,
+        "recall": 0.6628895184135978,
+        "f1": 0.7503006012024048,
+        "support": 1412
+      },
+      "Written notification about debt": {
+        "precision": 0.3825434708489601,
+        "recall": 0.3923076923076923,
+        "f1": 0.3873640600725013,
+        "support": 2860
+      },
+      "Problem with a purchase shown on your statement": {
+        "precision": 0.8406926406926407,
+        "recall": 0.9898063200815495,
+        "f1": 0.9091760299625468,
+        "support": 2943
+      },
+      "False statements or representation": {
+        "precision": 0.35212173167595373,
+        "recall": 0.5663564288176491,
+        "f1": 0.43425399762125017,
+        "support": 2901
+      },
+      "Trouble during payment process": {
+        "precision": 0.8897435897435897,
+        "recall": 0.9959816303099885,
+        "f1": 0.9398699891657638,
+        "support": 1742
+      },
+      "Dealing with your lender or servicer": {
+        "precision": 0.7596229379418696,
+        "recall": 0.984725050916497,
+        "f1": 0.857649667405765,
+        "support": 982
+      },
+      "Took or threatened to take negative or legal action": {
+        "precision": 0.3534940743767879,
+        "recall": 0.4848654708520179,
+        "f1": 0.4088867879933822,
+        "support": 1784
+      },
+      "Closing an account": {
+        "precision": 0.5268065268065268,
+        "recall": 0.7880055788005579,
+        "f1": 0.6314613020396759,
+        "support": 1434
+      },
+      "Fraud or scam": {
+        "precision": 0.7191943127962085,
+        "recall": 0.8841951930080116,
+        "f1": 0.7932048350212348,
+        "support": 1373
+      },
+      "Problem caused by your funds being low": {
+        "precision": 0.5079754601226993,
+        "recall": 0.6115214180206795,
+        "f1": 0.5549597855227882,
+        "support": 677
+      }
+    },
+    "train_rows": 85348,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_dimension": 384
+  },
+  "_meta": {
+    "stage": "classifier_baselines",
+    "seed": 42,
+    "train_sample_requested": 180000,
+    "tfidf_train_rows": 153618,
+    "test_rows": 90261,
+    "label_names": [
+      "Incorrect information on your report",
+      "Improper use of your report",
+      "Problem with a company's investigation into an existing problem",
+      "Attempts to collect debt not owed",
+      "Managing an account",
+      "Other transaction problem",
+      "Written notification about debt",
+      "Problem with a purchase shown on your statement",
+      "False statements or representation",
+      "Trouble during payment process",
+      "Dealing with your lender or servicer",
+      "Took or threatened to take negative or legal action",
+      "Closing an account",
+      "Fraud or scam",
+      "Problem caused by your funds being low"
+    ],
+    "elapsed_seconds": 244.1
+  }
+}

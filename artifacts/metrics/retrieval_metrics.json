@@ -1,0 +1,17 @@
+{
+  "stage": "retrieval_eval",
+  "n": 120,
+  "top_k": 10,
+  "model": "BAAI/bge-small-en-v1.5",
+  "collection": "cfpb_historical_narratives",
+  "same_issue_rate_at": {
+    "1": 0.5166666666666667,
+    "3": 0.7416666666666667,
+    "5": 0.8,
+    "10": 0.9083333333333333
+  },
+  "mrr": 0.6447486772486772,
+  "mean_similarity": 0.8934671141666667,
+  "mean_latency_sec": 0.03259015416688271,
+  "median_latency_sec": 0.028237100001206272
+}

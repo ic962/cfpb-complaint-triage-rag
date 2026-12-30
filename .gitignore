@@ -1,0 +1,31 @@
+# Local environment and tools
+.venv/
+tools/
+logs/
+*.log
+.qdrant-initialized
+reports/代码仓库-*.zip
+
+# Raw and derived data (never commit complaint text)
+data/
+models/
+# Artifacts are local, except aggregate metrics needed to audit the report.
+artifacts/*
+!artifacts/metrics/
+artifacts/metrics/*
+!artifacts/metrics/*.json
+!artifacts/metrics/*.csv
+# Spark writes directory outputs whose names end in .csv; ignore those helpers.
+artifacts/metrics/*.csv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
